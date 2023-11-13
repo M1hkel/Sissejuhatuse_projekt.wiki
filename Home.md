@@ -10,4 +10,4 @@ recipe.html on veel alamleht, kus on juba retseptid ise.
 
 ### 2ndbranch
 
-2ndbranch'is on praegu vanem versioon (mida validaator peab väga defektiivseks).
+2ndbranch'is on praegu veebilehe vanem, algne versioon
