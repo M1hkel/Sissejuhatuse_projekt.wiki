@@ -1,12 +1,36 @@
-# Welcome to the Sissejuhatuse_projekt wiki!
+# Tere tulemast meie projekti wiki'sse!
 
-### html failidest:
+## Veebilehe sisu ja eesmärk
 
-index on main-leht.
+## Tiimiliikmed
 
-recipes.html on alamleht, kuhu saab index'ist ja kus leiduvad retseptide kategooriad. Kasutaja valib kategooriat selle järgi, mis tüüpi toitu ta tahab valmistada.
+Seda veebilehte tegid Mihkel Maspanov, Henri Rüütli ja Andrei Potrebin.
+
+## Tiimisisene jaotus
+
+Andrei tegi
+
+Henri tegi
+
+Mihkel tegi
+
+## Failide selgitused
+
+### html failid:
+
+index on main-leht ehk peamine menüü, kust saab valida retsepti kategooriat. Kasutaja valib kategooriat selle järgi, mis tüüpi toitu ta tahab valmistada.
+
+recipes.html on alamleht, kuhu saab index'ist ja kus leiduvad retseptide loetelud.
 
 recipe.html on veel alamleht, kus on juba retseptid ise.
+
+### css fail
+
+Kujundus on tehtud css faili abil, kus on seadistatud kirjastiil, erinevate tekstitüüpide suurused, reavahed, värvid jne; tabelite, piltide ja loetelude visuaalsed omadused ja paiknevus.
+
+## Branch'id
+
+Main in veebilehe lõplik versioon. Peale main branchi oli meil töökäigus kasutusel ka mõned teised.
 
 ### 2ndbranch
 
