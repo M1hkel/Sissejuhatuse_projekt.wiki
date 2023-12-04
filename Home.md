@@ -12,7 +12,7 @@ Seda veebilehte tegid Mihkel Maspanov, Henri Rüütli ja Andrei Potrebin.
 
 ## Tiimisisene jaotus
 
-Andrei tegi kolmandad retseptid (Regular Recipe 3, Vegan Recipe 3, Budget Recipe 3), tagasitulekuks lingi, töötas kujundusega (nt piltide välimus, teksti välimus), tegi osa Javascripti'ga funktsionaalsust.
+Andrei tegi kolmandad retseptid (Regular Recipe 3, Vegan Recipe 3, Budget Recipe 3), tagasitulekuks lingi, töötas kujundusega (nt piltide välimus, teksti välimus), tegi osa Javascripti'ga funktsionaalsust ning About Us.
 
 Henri tegi
 
