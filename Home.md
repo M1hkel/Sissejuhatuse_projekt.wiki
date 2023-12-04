@@ -35,3 +35,7 @@ Main in veebilehe lõplik versioon. Peale main branchi oli meil töökäigus kas
 ### 2ndbranch
 
 2ndbranch'is on praegu veebilehe vanem, algne versioon
+
+### test
+
+Mõnikord tuli küsida teiste arvamust enne, kui main'isse commiti teha. Selleks on branchid nimedega test-Nimi.
