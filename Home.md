@@ -12,9 +12,9 @@ Seda veebilehte tegid Mihkel Maspanov, Henri Rüütli ja Andrei Potrebin.
 
 ## Tiimisisene jaotus
 
-Andrei tegi kolmandad retseptid (Regular Recipe 3, Vegan Recipe 3, Budget Recipe 3), tagasitulekuks lingi, töötas kujundusega (nt piltide välimus, teksti välimus), tegi osa Javascripti'ga funktsionaalsust ning About Us.
+Andrei tegi kolmandad retseptid (Regular Recipe 3, Vegan Recipe 3, Budget Recipe 3), ülemises osas päise, töötas kujundusega ning tegi About Us.
 
-Henri tegi
+Henri tegi retseptid nr2 (Regular Recipe 2, Vegan Recipe 2, Budget Recipe 2), kontrollis koodi validaatoriga ja postitas valmis veebilehe kodu.ut.ee'le.
 
 Mihkel tegi
 
