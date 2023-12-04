@@ -2,13 +2,17 @@
 
 ## Veebilehe sisu ja eesmärk
 
+Meie veebileht on kokandusele pühendatud koht, kus kasutaja saab leida retsepte sõltuvalt sellest, millist tüüpi rooga nad valmistada soovivad. Meie retseptid on jaotatud kolme kategooriasse: tavalised (regular) retseptid kõigile, veganretseptid (vegan) taimetoitlike eelistustega inimestele ja eelarveroad (budget recipes), et saaksid süüa maitsvalt, kulutamata palju raha. Meie veebileht koosneb avalehest, retseptide loendist ja retseptist. Kompaktsuse jaoks kasutame üht lehte kõigi retseptide jaoks ning kuvame küsitud retsepti muutujate abil.
+
+Veebilehe esmärk on pakkuda lihtsaid samm-sammult retsepte, mida saab kasutada toidu valmistamiseks.
+
 ## Tiimiliikmed
 
 Seda veebilehte tegid Mihkel Maspanov, Henri Rüütli ja Andrei Potrebin.
 
 ## Tiimisisene jaotus
 
-Andrei tegi kolmandad retseptid (Regular Recipe 3, Vegan Recipe 3, Budget Recipe 3), lisas tagasitulekuks lingi, töötas kujundusega (nt piltide välimus, teksti välimus).
+Andrei tegi kolmandad retseptid (Regular Recipe 3, Vegan Recipe 3, Budget Recipe 3), tagasitulekuks lingi, töötas kujundusega (nt piltide välimus, teksti välimus), tegi osa Javascripti'ga funktsionaalsust.
 
 Henri tegi
 
