@@ -16,7 +16,7 @@ Andrei tegi kolmandad retseptid (Regular Recipe 3, Vegan Recipe 3, Budget Recipe
 
 Henri tegi retseptid nr2 (Regular Recipe 2, Vegan Recipe 2, Budget Recipe 2), kontrollis koodi validaatoriga ja postitas valmis veebilehe kodu.ut.ee'le.
 
-Mihkel tegi
+Mihkel tegi esimesed retseptid (Regular Recipe 1, Vegan Recipe 1, Budget Recipe 1) ja oli GitHubi repo haldaja.
 
 ## Failide selgitused
 
